@@ -6216,6 +6216,31 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7504064317329221703, guid: 354ed21543bd6d142a5430da223071a9,
+        type: 3}
+      propertyPath: sceneMusic.Path
+      value: event:/Space Synths
+      objectReference: {fileID: 0}
+    - target: {fileID: 7504064317329221703, guid: 354ed21543bd6d142a5430da223071a9,
+        type: 3}
+      propertyPath: sceneMusic.Guid.Data1
+      value: -1731428124
+      objectReference: {fileID: 0}
+    - target: {fileID: 7504064317329221703, guid: 354ed21543bd6d142a5430da223071a9,
+        type: 3}
+      propertyPath: sceneMusic.Guid.Data2
+      value: 1340487001
+      objectReference: {fileID: 0}
+    - target: {fileID: 7504064317329221703, guid: 354ed21543bd6d142a5430da223071a9,
+        type: 3}
+      propertyPath: sceneMusic.Guid.Data3
+      value: -1725202005
+      objectReference: {fileID: 0}
+    - target: {fileID: 7504064317329221703, guid: 354ed21543bd6d142a5430da223071a9,
+        type: 3}
+      propertyPath: sceneMusic.Guid.Data4
+      value: 2114839644
+      objectReference: {fileID: 0}
     - target: {fileID: 7508134702048065723, guid: 354ed21543bd6d142a5430da223071a9,
         type: 3}
       propertyPath: m_LocalPosition.x

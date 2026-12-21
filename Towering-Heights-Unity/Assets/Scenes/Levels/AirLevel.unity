@@ -12437,6 +12437,31 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -20
       objectReference: {fileID: 0}
+    - target: {fileID: 7504064317329221703, guid: 354ed21543bd6d142a5430da223071a9,
+        type: 3}
+      propertyPath: sceneMusic.Path
+      value: event:/Air Winds
+      objectReference: {fileID: 0}
+    - target: {fileID: 7504064317329221703, guid: 354ed21543bd6d142a5430da223071a9,
+        type: 3}
+      propertyPath: sceneMusic.Guid.Data1
+      value: 1661179203
+      objectReference: {fileID: 0}
+    - target: {fileID: 7504064317329221703, guid: 354ed21543bd6d142a5430da223071a9,
+        type: 3}
+      propertyPath: sceneMusic.Guid.Data2
+      value: 1226536252
+      objectReference: {fileID: 0}
+    - target: {fileID: 7504064317329221703, guid: 354ed21543bd6d142a5430da223071a9,
+        type: 3}
+      propertyPath: sceneMusic.Guid.Data3
+      value: 1462404278
+      objectReference: {fileID: 0}
+    - target: {fileID: 7504064317329221703, guid: 354ed21543bd6d142a5430da223071a9,
+        type: 3}
+      propertyPath: sceneMusic.Guid.Data4
+      value: 1986643075
+      objectReference: {fileID: 0}
     - target: {fileID: 8330351258981275701, guid: 354ed21543bd6d142a5430da223071a9,
         type: 3}
       propertyPath: m_LocalRotation.w
